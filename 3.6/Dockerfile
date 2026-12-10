@@ -2,14 +2,14 @@
 #
 # This file is available under the following license:
 # under LGPL 2.1 (LICENSE.TXT) Copyright 2020 Torsten Friebe <tfr@users.sourceforge.net>
-FROM tomcat:10.1-jdk17-temurin-resolute
+FROM tomcat:10.1-jdk17-temurin
 
 RUN apt-get update && apt-get -yq install zip
 
 LABEL maintainer="Torsten Friebe <tfr@users.sourceforge.net>"
 
 # set deegree version
-ARG DEEGREE_VERSION=3.6.16
+ARG DEEGREE_VERSION=3.6.17
 
 # API key to use; if empty API key will not change
 ENV DEEGREE_API_KEY=
